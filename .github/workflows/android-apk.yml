@@ -4,13 +4,6 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - 'index.html'
-      - 'style.css'
-      - 'game.js'
-      - 'package.json'
-      - 'capacitor.config.json'
-      - '.github/workflows/android-apk.yml'
   release:
     types: [published]
 
