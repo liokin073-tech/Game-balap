@@ -1,0 +1,9 @@
+{
+  "appId": "id.loncengstock.rallyrush",
+  "appName": "Rally Rush",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#101b17"
+  }
+}
